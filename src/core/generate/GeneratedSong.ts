@@ -9,8 +9,13 @@ export interface GeneratorStats {
   readonly iterations: number
   readonly backtracks: number
   readonly jumps: number
-  /** Share of the steps with more than one way on, 0–1: low means it mostly copied. */
-  readonly choice: number
+  /**
+   * How much of the lead part is passages lifted from the source, 0–1. The first songs were stored
+   * without this and `freedom`.
+   */
+  readonly match?: number
+  /** How open the lead part's choices were, 0–1: 1 is a coin flip or better at every step. */
+  readonly freedom?: number
   readonly finished: FinishReason
 }
 

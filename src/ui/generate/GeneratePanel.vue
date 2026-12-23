@@ -9,14 +9,13 @@ import AppButton from '../components/AppButton.vue'
 import IconButton from '../components/IconButton.vue'
 import PanelHeader from '../components/PanelHeader.vue'
 import ToggleField from '../components/ToggleField.vue'
-import { formatTime } from '../format/formatTime'
 import { draftFileName, useGeneratorStore } from '../stores/generatorStore'
 import { useSettingsStore } from '../stores/settingsStore'
 import { useToastStore } from '../stores/toastStore'
 import { useUiStateStore } from '../stores/uiStateStore'
-import { describeStats } from './describeStats'
 import { downloadFile } from './downloadFile'
 import GeneratorFieldRow from './GeneratorFieldRow.vue'
+import SongReport from './SongReport.vue'
 
 /**
  * The generator, docked beside the highway: what it learns from, the seed, Generate, how the last
@@ -38,9 +37,7 @@ const sections = computed(() =>
   })),
 )
 const anyChanged = computed(() => sections.value.some((s) => s.changed))
-const stats = computed(() =>
-  store.comparable && store.draft !== null ? store.draft.stored.stats : null,
-)
+const made = computed(() => (store.comparable && store.draft !== null ? store.draft.stored : null))
 const kept = computed(() => store.draft?.stored.keptAs !== null)
 const seedText = ref<string | null>(null)
 
@@ -143,16 +140,14 @@ function download(): void {
         </p>
       </section>
 
-      <section v-if="stats" class="made" aria-label="Last song" data-testid="generate-stats">
-        <h3 class="section-caps">Last song · {{ formatTime(stats.seconds) }}</h3>
-        <p v-for="line in describeStats(stats)" :key="line" class="stat">{{ line }}</p>
+      <SongReport v-if="made" class="made" :stats="made.stats" :settings="made.settings">
         <div class="row">
           <AppButton size="sm" :disabled="kept" data-testid="keep" @click="emit('keep')">{{
             kept ? 'In the library' : 'Keep in library'
           }}</AppButton>
           <AppButton size="sm" data-testid="download" @click="download">Save MIDI</AppButton>
         </div>
-      </section>
+      </SongReport>
 
       <AppAccordion v-model="ui.generateSection" :items="sections">
         <template v-for="section in sections" :key="section.value" #[section.value]>
@@ -303,16 +298,6 @@ function download(): void {
   margin: 4px 0 0;
   color: var(--text-3);
   font-size: var(--text-sm);
-}
-
-.stat {
-  margin: 2px 0;
-  color: var(--text-2);
-  font-size: var(--text-sm);
-}
-
-.made .row {
-  margin-top: 8px;
 }
 
 .options {

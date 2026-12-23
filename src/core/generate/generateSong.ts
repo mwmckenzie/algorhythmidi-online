@@ -9,6 +9,7 @@ import type { GeneratedSong } from './GeneratedSong'
 import type { GeneratorSettings } from './GeneratorSettings'
 import type { GeneratorSource } from './GeneratorSource'
 import { last } from './last'
+import { matchToSource } from './matchToSource'
 import { MeterPlan } from './MeterPlan'
 import type { OutNote } from './OutNote'
 import { shapeVelocities } from './shapeVelocities'
@@ -21,6 +22,8 @@ import { writeSongFile } from './writeSongFile'
 
 /** The longest a tempo event can say, in µs per quarter note. */
 const MAX_MICROS = 0xffffff
+/** Steps in a row that make a passage of the source, when Memory isn't what makes them so. */
+const PASSAGE = 8
 const HAND_CHANNEL: Readonly<Record<Hand, number>> = { right: 0, left: 1 }
 
 /**
@@ -44,12 +47,13 @@ export function generateSong(
 
   const grid = settings.matchGrid === 'exact' ? 1 : (ppq * 4) / Number(settings.matchGrid)
   const firstStart = Math.min(...parts.map((notes) => (notes[0] as SourceNote).start))
-  const blocks = buildBlocks(leadNotes, {
-    grid,
-    matchLengths: settings.matchLengths,
-    chordTicks: (ppq * settings.chordWindow) / 100,
-    from: firstStart,
-  })
+  const cut = { chordTicks: (ppq * settings.chordWindow) / 100, from: firstStart }
+  const blocks = buildBlocks(leadNotes, { ...cut, grid, matchLengths: settings.matchLengths })
+  // The same steps by what is heard, to the 32nd: how alike two songs are mustn't depend on how
+  // loosely the chain compares.
+  const heard = buildBlocks(leadNotes, { ...cut, grid: ppq / 8, matchLengths: false }).map(
+    (b) => b.key,
+  )
 
   const bars = BarMap.fromSong(song, source.override)
   const meters = Array.from({ length: bars.barCount }, (_, i) => bars.timeSignature(i + 1))
@@ -134,7 +138,13 @@ export function generateSong(
       iterations: lead.iterations,
       backtracks: lead.backtracks,
       jumps: lead.jumps,
-      choice: lead.choices / Math.max(1, lead.placed.length - 1),
+      match: matchToSource(
+        placed.map((p) => heard[p.block.index] as string),
+        heard,
+        // With a long memory, runs a little longer than it are a matter of course.
+        Math.max(PASSAGE, settings.order * 2),
+      ),
+      freedom: lead.freedom,
       finished: lead.finished,
     },
   }

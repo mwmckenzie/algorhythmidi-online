@@ -72,6 +72,14 @@ describe('generateSong', () => {
     expect(pitches(made)).toEqual(pitches(source.song))
   })
 
+  it('measures more freedom and less of the source with a shorter memory', () => {
+    const source = load('mozart-sonata-k545-1.mid')
+    const stats = (order: number) => generateSong(source, settings({ order }), 1).stats
+    const [short, long] = [stats(1), stats(4)]
+    expect(short.freedom).toBeGreaterThan(long.freedom as number)
+    expect(short.match).toBeLessThan(long.match as number)
+  })
+
   it('stops at the most bars, on the bar line', () => {
     const source = load('bach-minuet-in-g-anh-116.mid')
     const made = generateSong(source, settings({ maxBars: 16, blockCount: 5000 }), 1)

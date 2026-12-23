@@ -41,6 +41,10 @@
   --on-primary: #0b1020;
   --secondary: #7ee0c3;
   --secondary-rgb: 126 224 195;
+  /* A reading's level, cool to warm: neither end is the good one, so no red or green. */
+  --level-low-rgb: 138 180 255;
+  --level-middle-rgb: 201 168 245;
+  --level-high-rgb: 244 186 122;
   --selection: rgb(var(--primary-rgb) / 16%);
   --focus-ring: 0 0 0 2px rgb(var(--primary-rgb) / 70%);
   /* Text fields: a 1 px primary ring on focus, nothing at rest. */

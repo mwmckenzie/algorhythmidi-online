@@ -27,14 +27,14 @@ export interface LeadResult {
   readonly backtracks: number
   /** Dead ends left by jumping somewhere else in the source. */
   readonly jumps: number
-  /** Steps with more than one way on. */
-  readonly choices: number
+  /** How open each step's choice was, on average, 0–1: a jump or a forced step counts as 0. */
+  readonly freedom: number
 }
 
 interface Frame extends PlacedBlock {
   readonly seconds: number
   chooser: StepChooser | null
-  readonly choice: boolean
+  readonly freedom: number
 }
 
 /**
@@ -86,9 +86,9 @@ export function writeLead(input: {
   }
 
   const frames: Frame[] = []
-  const push = (block: Block, start: number, choice = false) => {
+  const push = (block: Block, start: number, freedom = 0) => {
     const seconds = (last(frames)?.seconds ?? 0) + secondsOf(block)
-    frames.push({ block, start, seconds, chooser: null, choice })
+    frames.push({ block, start, seconds, chooser: null, freedom })
   }
   const endOf = (frame: Frame) => frame.start + frame.block.duration
 
@@ -140,7 +140,7 @@ export function writeLead(input: {
     )
     const next = top.chooser.next()
     if (next !== null) {
-      push(next, tick, top.chooser.firstChoice > 1)
+      push(next, tick, top.chooser.freedom)
       // Past the furthest point: that dead end is behind us.
       if (peak !== null && frames.length > peak.length) {
         peak = null
@@ -170,6 +170,7 @@ export function writeLead(input: {
     iterations,
     backtracks,
     jumps,
-    choices: frames.filter((f) => f.choice).length,
+    // The first step isn't chosen by the chain.
+    freedom: frames.reduce((sum, f) => sum + f.freedom, 0) / Math.max(1, frames.length - 1),
   }
 }

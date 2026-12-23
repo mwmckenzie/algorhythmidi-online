@@ -1,4 +1,5 @@
 import type { Block } from './Block'
+import { choiceFreedom } from './choiceFreedom'
 import type { GeneratorSettings } from './GeneratorSettings'
 import { last } from './last'
 import { pickWeighted } from './pickWeighted'
@@ -66,8 +67,8 @@ export class StepChooser {
   /** Memory lengths still to try, longest first. */
   private readonly orders: number[] = []
   private options: Option[] = []
-  /** Ways on at the first memory length that had any: more than one is a real choice. */
-  firstChoice = 0
+  /** How open the choice was at the first memory length with any way on, 0–1; null before that. */
+  private openness: number | null = null
 
   constructor(
     private readonly model: ChainModel,
@@ -83,12 +84,21 @@ export class StepChooser {
     for (let n = surprised ? 1 : recent.length; n >= 1; n--) this.orders.push(n)
   }
 
+  get freedom(): number {
+    return this.openness ?? 0
+  }
+
   next(): Block | null {
     while (this.options.length === 0) {
       const order = this.orders.shift()
       if (order === undefined) return null
       this.options = this.optionsAt(order)
-      if (this.firstChoice === 0) this.firstChoice = this.options.length
+      if (this.openness === null && this.options.length > 0) {
+        this.openness = choiceFreedom(
+          this.options.map((o) => o.weight),
+          this.settings.mutation / 100,
+        )
+      }
     }
     const mutate = this.settings.mutation > 0 && this.random() * 100 < this.settings.mutation
     const weights = this.options.map((o) => (mutate ? 1 : o.weight))
