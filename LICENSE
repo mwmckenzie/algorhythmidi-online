@@ -1,0 +1,13 @@
+Copyright (c) 2026 Matthew McKenzie. All rights reserved.
+
+Algorhythmidi — its source code, its built application (including the site served from GitHub Pages), its documentation, designs and other original material in this repository — is the property of Matthew McKenzie.
+
+No licence is granted. You may not use, copy, modify, merge, publish, distribute, sublicense, sell, host, or create derivative works from any part of it, in source or built form, without the copyright holder's express prior written permission. To ask, open an issue at https://github.com/mwmckenzie/algorhythmidi-online.
+
+The one exception: you may use the hosted application at its official address (https://mwmckenzie.github.io/algorhythmidi-online/) for your own personal, non-commercial use.
+
+This repository is public on GitHub. GitHub's Terms of Service let GitHub users view and fork it on GitHub; that grants no other rights.
+
+Third-party material in this repository is not covered by this notice and remains under its own licence: the bundled songs (each with its source and licence), the piano samples, and the software dependencies. See THIRD_PARTY_NOTICES.md.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.

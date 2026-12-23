@@ -1,0 +1,14 @@
+// The service worker (milestone 16): its own globals (WebWorker), none of the page's DOM.
+{
+  "extends": "@vue/tsconfig/tsconfig.json",
+  "include": ["src/sw/**/*.ts"],
+  "compilerOptions": {
+    "lib": ["ES2022", "WebWorker"],
+    "types": [],
+    "noUncheckedIndexedAccess": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.sw.tsbuildinfo"
+  }
+}

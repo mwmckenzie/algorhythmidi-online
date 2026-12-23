@@ -1,0 +1,2554 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "3e7aa35de192757a7eed2c5ad2e6bbaa7d5a78da774d87cebe92cdc4d233da9a",
+      "fileName": "minuet-in-g.mid",
+      "title": "Minuet in G",
+      "composer": "Christian Petzold (attrib. J.S. Bach)",
+      "tags": [
+        "early intermediate",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 91.404,
+        "durationTicks": 92135,
+        "ppq": 480,
+        "bars": 64,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 126,
+        "bpmMin": 126,
+        "bpmMax": 126,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 432,
+            "minPitch": 43,
+            "maxPitch": 83,
+            "averagePitch": 66.23
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "ours",
+        "url": "",
+        "licence": "CC0-1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "PianoMeister",
+        "edition": "Bach-Gesellschaft Ausgabe, vol. 43/2 (1894); checked against Mutopia #75",
+        "changes": "Repeats written out. Ornaments written out: the mordents in bars 3, 5, 11 and 13 as a quick three-note figure on the beat; the grace note before bar 8’s A as an eighth on the beat; a short trill on the upper note in bar 30."
+      }
+    },
+    {
+      "id": "05163d98a7a4b833fcf4a2822f798724f71a2cc0df77690638a190c5d348605f",
+      "fileName": "bach-minuet-in-g-anh-116.mid",
+      "title": "Minuet in G, BWV Anh. 116",
+      "composer": "Johann Sebastian Bach",
+      "tags": [
+        "beginner",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 115.2,
+        "durationTicks": 92160,
+        "ppq": 384,
+        "bars": 80,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 125,
+        "bpmMin": 125,
+        "bpmMax": 125,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 332,
+            "minPitch": 62,
+            "maxPitch": 81,
+            "averagePitch": 72.1
+          },
+          {
+            "channel": 1,
+            "noteCount": 288,
+            "minPitch": 38,
+            "maxPitch": 59,
+            "averagePitch": 50.35
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=77",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Bach-Gesellschaft",
+        "changes": "Repeats written out as the source has them."
+      }
+    },
+    {
+      "id": "3f0d85bdf6e6cf1af8fdc0d4b74a813591d592da7a3b390efcc3e9ab4b79a779",
+      "fileName": "bach-minuet-in-a-minor-anh-120.mid",
+      "title": "Minuet in A minor, BWV Anh. 120",
+      "composer": "Johann Sebastian Bach",
+      "tags": [
+        "beginner",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 126,
+        "durationTicks": 64512,
+        "ppq": 384,
+        "bars": 56,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 80,
+        "bpmMin": 80,
+        "bpmMax": 80,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 168,
+            "minPitch": 64,
+            "maxPitch": 81,
+            "averagePitch": 74.1
+          },
+          {
+            "channel": 2,
+            "noteCount": 162,
+            "minPitch": 36,
+            "maxPitch": 67,
+            "averagePitch": 54.12
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 384,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1612",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Bach-Gesellschaft Ausgabe, vol. 43 (1894)",
+        "changes": "Repeats written out as the source has them; the source’s spacer rest at the end of each half left out, so the bar lines fall where the score has them."
+      }
+    },
+    {
+      "id": "c7da23c63d515b939c1367ae076579eed8049168afb1a018b922b0fd8b6154c0",
+      "fileName": "mozart-minuet-in-f-k2.mid",
+      "title": "Minuet in F, K. 2",
+      "composer": "Wolfgang Amadeus Mozart",
+      "tags": [
+        "beginner",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 55.385,
+        "durationTicks": 36864,
+        "ppq": 384,
+        "bars": 32,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 104,
+        "bpmMin": 104,
+        "bpmMax": 104,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 114,
+            "minPitch": 60,
+            "maxPitch": 81,
+            "averagePitch": 68.89
+          },
+          {
+            "channel": 1,
+            "noteCount": 62,
+            "minPitch": 41,
+            "maxPitch": 62,
+            "averagePitch": 52.52
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1770",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Leipzig: Breitkopf & Härtel, 1877–1910, plate W.A.M. 2.4",
+        "changes": "The first half’s repeat written out as the source has it; tempo set by us: ♩ = 104 (no mark in the source)."
+      }
+    },
+    {
+      "id": "afea6aa7baadbc2117b8b0e1dae9d84be5b513feb78119f5975e0e46dbe86a6a",
+      "fileName": "schumann-melody-op68-1.mid",
+      "title": "Melody, Op. 68 No. 1",
+      "composer": "Robert Schumann",
+      "tags": [
+        "beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 62.609,
+        "durationTicks": 36864,
+        "ppq": 384,
+        "bars": 24,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 92,
+        "bpmMin": 92,
+        "bpmMax": 92,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 118,
+            "minPitch": 66,
+            "maxPitch": 81,
+            "averagePitch": 73.47
+          },
+          {
+            "channel": 2,
+            "noteCount": 185,
+            "minPitch": 55,
+            "maxPitch": 72,
+            "averagePitch": 64.35
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=647",
+        "licence": "CC-BY-SA-2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "attribution": "Typeset by Philippe Hézaine for the Mutopia Project",
+        "edition": "Peters",
+        "changes": "Tempo set from the score’s mark (pas vite): ♩ = 92 (the typesetter’s ♩ = 60 replaced)."
+      }
+    },
+    {
+      "id": "7af6c1c20db09d34963adf9e18d99266e51b6b26c361f0ba8d0d09d001a46bb7",
+      "fileName": "schumann-soldiers-march-op68-2.mid",
+      "title": "Soldiers’ March, Op. 68 No. 2",
+      "composer": "Robert Schumann",
+      "tags": [
+        "beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 47.25,
+        "durationTicks": 36288,
+        "ppq": 384,
+        "bars": 48,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 120,
+        "bpmMin": 120,
+        "bpmMax": 120,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 182,
+            "minPitch": 60,
+            "maxPitch": 79,
+            "averagePitch": 69.14
+          },
+          {
+            "channel": 3,
+            "noteCount": 130,
+            "minPitch": 48,
+            "maxPitch": 67,
+            "averagePitch": 56.34
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=650",
+        "licence": "CC-BY-SA-2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "attribution": "Typeset by Philippe Hézaine for the Mutopia Project",
+        "edition": "Peters",
+        "changes": null
+      }
+    },
+    {
+      "id": "4cbc609c90d60276ccc2a4abed316c2a91006a58c004eda11ad1e51d07b6fe1a",
+      "fileName": "burgmuller-la-candeur-op100-1.mid",
+      "title": "La Candeur, Op. 100 No. 1",
+      "composer": "Friedrich Burgmüller",
+      "tags": [
+        "beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 60,
+        "durationTicks": 58368,
+        "ppq": 384,
+        "bars": 38,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 152,
+        "bpmMin": 152,
+        "bpmMax": 152,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 249,
+            "minPitch": 64,
+            "maxPitch": 84,
+            "averagePitch": 74.26
+          },
+          {
+            "channel": 1,
+            "noteCount": 159,
+            "minPitch": 47,
+            "maxPitch": 68,
+            "averagePitch": 57.86
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=202",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Collection Litolff, 19th century",
+        "changes": "Repeats written out as the source has them, with the first and second endings."
+      }
+    },
+    {
+      "id": "57dcf894baf4108542f0906089bebe748bd9fa383c8f57f51a6d0ac490151149",
+      "fileName": "turk-das-rondo-im-kleinen.mid",
+      "title": "Das Rondo im Kleinen",
+      "composer": "Daniel Gottlob Türk",
+      "tags": [
+        "beginner",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 25.608,
+        "durationTicks": 22535,
+        "ppq": 480,
+        "bars": 24,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 110,
+        "bpmMin": 110,
+        "bpmMax": 110,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 126,
+            "minPitch": 41,
+            "maxPitch": 81,
+            "averagePitch": 62.31
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "pdmx",
+        "url": "https://musescore.com/user/13620466/scores/3971066",
+        "licence": "CC0-1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Typeset by Musikschule Tastenläufer on MuseScore; from the PDMX dataset (Long et al., 2024, CC BY 4.0)",
+        "edition": null,
+        "changes": "MIDI made from the MusicXML with MuseScore 4."
+      }
+    },
+    {
+      "id": "48925c16bb33a6e5ace454360e106f686c1d809be76e36a95640165af87eb838",
+      "fileName": "gurlitt-allegretto-op82.mid",
+      "title": "Allegretto in A minor (from The First Steps, Op. 82)",
+      "composer": "Cornelius Gurlitt",
+      "tags": [
+        "beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 32.831,
+        "durationTicks": 30467,
+        "ppq": 480,
+        "bars": 32,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 116,
+        "bpmMin": 116,
+        "bpmMax": 116,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 280,
+            "minPitch": 52,
+            "maxPitch": 84,
+            "averagePitch": 67.5
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "pdmx",
+        "url": "https://musescore.com/user/24795991/scores/5996532",
+        "licence": "CC0-1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Typeset by odikrause on MuseScore; from the PDMX dataset (Long et al., 2024, CC BY 4.0)",
+        "edition": "Op. 82 (Cranz, 1877); number not identified",
+        "changes": "MIDI made from the MusicXML with MuseScore 4."
+      }
+    },
+    {
+      "id": "81c027f957b9f20a4525905880fc2fb1f9a3854dbb59c1a997ed761f89be6f14",
+      "fileName": "bach-march-in-e-flat-anh-127.mid",
+      "title": "March in E♭, BWV Anh. 127",
+      "composer": "Johann Sebastian Bach",
+      "tags": [
+        "late beginner",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 140,
+        "durationTicks": 86016,
+        "ppq": 384,
+        "bars": 56,
+        "timeSignatures": [
+          "2/2"
+        ],
+        "bpm": 96,
+        "bpmMin": 96,
+        "bpmMax": 96,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 428,
+            "minPitch": 63,
+            "maxPitch": 84,
+            "averagePitch": 71.92
+          },
+          {
+            "channel": 2,
+            "noteCount": 286,
+            "minPitch": 34,
+            "maxPitch": 60,
+            "averagePitch": 50.68
+          }
+        ],
+        "meter": {
+          "main": "2/2",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/2"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 384,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1614",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Bach-Gesellschaft Ausgabe, vol. 43 (1894)",
+        "changes": "Repeats written out as the source has them; the source’s spacer rest at the end of each half left out, so the bar lines fall where the score has them."
+      }
+    },
+    {
+      "id": "461b171edc0b9e327e5e520bf477e30635091db7cf575c6beb079c6a75f87e3b",
+      "fileName": "burgmuller-arabesque-op100-2.mid",
+      "title": "Arabesque, Op. 100 No. 2",
+      "composer": "Friedrich Burgmüller",
+      "tags": [
+        "late beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 43.421,
+        "durationTicks": 42240,
+        "ppq": 384,
+        "bars": 55,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 152,
+        "bpmMin": 152,
+        "bpmMax": 152,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 180,
+            "minPitch": 57,
+            "maxPitch": 93,
+            "averagePitch": 75.04
+          },
+          {
+            "channel": 1,
+            "noteCount": 300,
+            "minPitch": 45,
+            "maxPitch": 69,
+            "averagePitch": 60.42
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=203",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Collection Litolff, 19th century",
+        "changes": "Repeats written out as the source has them, with the first and second endings."
+      }
+    },
+    {
+      "id": "c7129a4402e81854a2c5dc0e674976fa6193ada9df2ee08bc692ecaccc25b6fb",
+      "fileName": "burgmuller-innocence-op100-5.mid",
+      "title": "Innocence, Op. 100 No. 5",
+      "composer": "Friedrich Burgmüller",
+      "tags": [
+        "late beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 50.893,
+        "durationTicks": 36480,
+        "ppq": 384,
+        "bars": 32,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 112,
+        "bpmMin": 112,
+        "bpmMax": 112,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 249,
+            "minPitch": 57,
+            "maxPitch": 96,
+            "averagePitch": 78.72
+          },
+          {
+            "channel": 1,
+            "noteCount": 165,
+            "minPitch": 41,
+            "maxPitch": 65,
+            "averagePitch": 57.78
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=214",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Collection Litolff, 19th century",
+        "changes": "Repeats written out as the source has them, with the first and second endings."
+      }
+    },
+    {
+      "id": "197f870dea372a09c7905b9b02c6ed3b4c6b10b18a3b79c421ca01947dc45991",
+      "fileName": "schumann-wild-horseman-op68-8.mid",
+      "title": "The Wild Horseman, Op. 68 No. 8",
+      "composer": "Robert Schumann",
+      "tags": [
+        "late beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 37.697,
+        "durationTicks": 36672,
+        "ppq": 384,
+        "bars": 32,
+        "timeSignatures": [
+          "6/8"
+        ],
+        "bpm": 152,
+        "bpmMin": 152,
+        "bpmMax": 152,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 193,
+            "minPitch": 60,
+            "maxPitch": 77,
+            "averagePitch": 68.93
+          },
+          {
+            "channel": 3,
+            "noteCount": 224,
+            "minPitch": 48,
+            "maxPitch": 65,
+            "averagePitch": 57.42
+          }
+        ],
+        "meter": {
+          "main": "6/8",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "6/8"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 192,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=655",
+        "licence": "CC-BY-SA-2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "attribution": "Typeset by Philippe Hézaine for the Mutopia Project",
+        "edition": "Peters",
+        "changes": null
+      }
+    },
+    {
+      "id": "a9717d793785c3c702d85e20f99a81de60faedd29fc4e7dcb240fbc99a9b0d2b",
+      "fileName": "tchaikovsky-wooden-soldiers-op39-5.mid",
+      "title": "March of the Wooden Soldiers, Op. 39 No. 5",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "tags": [
+        "late beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 40.5,
+        "durationTicks": 36288,
+        "ppq": 384,
+        "bars": 48,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 140,
+        "bpmMin": 140,
+        "bpmMax": 140,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 167,
+            "minPitch": 64,
+            "maxPitch": 79,
+            "averagePitch": 72.15
+          },
+          {
+            "channel": 1,
+            "noteCount": 151,
+            "minPitch": 57,
+            "maxPitch": 74,
+            "averagePitch": 64.25
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1806",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Schirmer, 1904",
+        "changes": null
+      }
+    },
+    {
+      "id": "b77374b519cab983751fd182cab2ffcc97e84b9452c9bea0bdbd6605b9502e8d",
+      "fileName": "kuhlau-sonatina-op20-1-allegro.mid",
+      "title": "Sonatina Op. 20 No. 1, 1st mvt",
+      "composer": "Friedrich Kuhlau",
+      "tags": [
+        "late beginner",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 220.5,
+        "durationTicks": 169344,
+        "ppq": 384,
+        "bars": 111,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 120,
+        "bpmMin": 120,
+        "bpmMax": 120,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 927,
+            "minPitch": 52,
+            "maxPitch": 96,
+            "averagePitch": 75.45
+          },
+          {
+            "channel": 1,
+            "noteCount": 543,
+            "minPitch": 35,
+            "maxPitch": 69,
+            "averagePitch": 59.2
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=232",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "B. Schott’s Söhne, 19th century",
+        "changes": "The exposition’s repeat written out as the source has it."
+      }
+    },
+    {
+      "id": "b87f683ceb14bde4f1bd975cbd04ffa3843ff3d425f8d8b0a19eeab7beb75cec",
+      "fileName": "gurlitt-reverie.mid",
+      "title": "Reverie (Träumerei)",
+      "composer": "Cornelius Gurlitt",
+      "tags": [
+        "late beginner",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 65.449,
+        "durationTicks": 62831,
+        "ppq": 480,
+        "bars": 44,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 120,
+        "bpmMin": 120,
+        "bpmMax": 120,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 233,
+            "minPitch": 36,
+            "maxPitch": 86,
+            "averagePitch": 62.04
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "pdmx",
+        "url": "https://musescore.com/user/15479/scores/26659",
+        "licence": "CC0-1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Typeset by Eric on MuseScore; from the PDMX dataset (Long et al., 2024, CC BY 4.0)",
+        "edition": "opus not identified (possibly Op. 210 No. 32, by title)",
+        "changes": "MIDI made from the MusicXML with MuseScore 4."
+      }
+    },
+    {
+      "id": "a73d4e69df5352ae0d884b208456c2016c7bf800395782e12977a0e2e0a25ebc",
+      "fileName": "canon-in-d-easy.mid",
+      "title": "Canon in D (easy)",
+      "composer": "Johann Pachelbel",
+      "tags": [
+        "early intermediate",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 272.498,
+        "durationTicks": 216863,
+        "ppq": 480,
+        "bars": 113,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 100,
+        "bpmMin": 100,
+        "bpmMax": 100,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1182,
+            "minPitch": 26,
+            "maxPitch": 86,
+            "averagePitch": 58.75
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "ours",
+        "url": "",
+        "licence": "CC0-1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "PianoMeister",
+        "edition": "Canon per 3 Violini e Basso, as typeset in Mutopia #2047 (CC BY 4.0)",
+        "changes": "Our solo-piano arrangement: violin I in the right hand with the canon in cycle 3, the ground in the left; the 32nd-note runs of cycles 10, 11, 18 and 19 simplified to the original’s 16th grid, keeping their shape."
+      }
+    },
+    {
+      "id": "365dc51f22f89c005d71343df592d9b08fdc314042027989557f1eebcd8bc107",
+      "fileName": "clementi-sonatina-op36-1.mid",
+      "title": "Sonatina Op. 36 No. 1, 1st mvt",
+      "composer": "Muzio Clementi",
+      "tags": [
+        "early intermediate",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 58.077,
+        "durationTicks": 57984,
+        "ppq": 384,
+        "bars": 38,
+        "timeSignatures": [
+          "2/2"
+        ],
+        "bpm": 156,
+        "bpmMin": 156,
+        "bpmMax": 156,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 227,
+            "minPitch": 55,
+            "maxPitch": 86,
+            "averagePitch": 70.87
+          },
+          {
+            "channel": 1,
+            "noteCount": 106,
+            "minPitch": 36,
+            "maxPitch": 65,
+            "averagePitch": 52.02
+          }
+        ],
+        "meter": {
+          "main": "2/2",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/2"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=804",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Sonatina Album, G. Schirmer, 1893",
+        "changes": null
+      }
+    },
+    {
+      "id": "94f7f9596b0c07141eba3ff009c9fca997949e2972e613b0d2f2269da436cb4c",
+      "fileName": "schumann-happy-farmer.mid",
+      "title": "The Happy Farmer, Op. 68 No. 10",
+      "composer": "Robert Schumann",
+      "tags": [
+        "early intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 49.901,
+        "durationTicks": 40080,
+        "ppq": 480,
+        "bars": 20,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 131.5,
+        "bpmMin": 93.5,
+        "bpmMax": 103,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 352,
+            "minPitch": 46,
+            "maxPitch": 77,
+            "averagePitch": 62.2
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 1920,
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/schum.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "a6b7c66d88ce20ec3c547e175a77a611094cc6fcab8f4fa141de76370b439f67",
+      "fileName": "chopin-prelude-e-minor.mid",
+      "title": "Prelude in E minor, Op. 28 No. 4",
+      "composer": "Frédéric Chopin",
+      "tags": [
+        "early intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 98.526,
+        "durationTicks": 49920,
+        "ppq": 480,
+        "bars": 25,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 190,
+        "bpmMin": 47.21,
+        "bpmMax": 73.5,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 604,
+            "minPitch": 28,
+            "maxPitch": 84,
+            "averagePitch": 57.02
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 1920,
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/chopin.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "112c3b61dab55f58bc44d9f3522ef21b3479ffa1953097783ff8c4f10e40175d",
+      "fileName": "tchaikovsky-old-french-song.mid",
+      "title": "Old French Song, Op. 39 No. 16",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "tags": [
+        "early intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 55.286,
+        "durationTicks": 24768,
+        "ppq": 384,
+        "bars": 32,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 70,
+        "bpmMin": 70,
+        "bpmMax": 70,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 99,
+            "minPitch": 58,
+            "maxPitch": 77,
+            "averagePitch": 71.11
+          },
+          {
+            "channel": 1,
+            "noteCount": 89,
+            "minPitch": 43,
+            "maxPitch": 67,
+            "averagePitch": 57.48
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 192,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2080",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Schirmer, 1904",
+        "changes": null
+      }
+    },
+    {
+      "id": "71bb486d6bef3540f571618a886c31c504fd18981b625f6af9beb3ebe445afa0",
+      "fileName": "swedish-dance-9.mid",
+      "title": "Swedish Dance No. 9",
+      "composer": "Traditional (Swedish, 1814)",
+      "tags": [
+        "early intermediate",
+        "folk",
+        "swedish"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 68.4,
+        "durationTicks": 43776,
+        "ppq": 384,
+        "bars": 38,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 100,
+        "bpmMin": 100,
+        "bpmMax": 100,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 325,
+            "minPitch": 67,
+            "maxPitch": 82,
+            "averagePitch": 73.62
+          },
+          {
+            "channel": 1,
+            "noteCount": 366,
+            "minPitch": 43,
+            "maxPitch": 62,
+            "averagePitch": 56.68
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=831",
+        "licence": "CC-BY-2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "attribution": "Typeset by Erik Sjölund for the Mutopia Project",
+        "edition": "Traditioner af Swenska Folk-Dansar, 1st part, 1814",
+        "changes": null
+      }
+    },
+    {
+      "id": "1308d9a87f7a0e4d40b5602e858c3a10ae6bfa69b1541d66bf154bc201ba5f09",
+      "fileName": "swedish-dance-1.mid",
+      "title": "Swedish Dance No. 1",
+      "composer": "Traditional (Swedish, 1814)",
+      "tags": [
+        "early intermediate",
+        "folk",
+        "swedish"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 43.2,
+        "durationTicks": 27648,
+        "ppq": 384,
+        "bars": 24,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 100,
+        "bpmMin": 100,
+        "bpmMax": 100,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 242,
+            "minPitch": 62,
+            "maxPitch": 79,
+            "averagePitch": 70.88
+          },
+          {
+            "channel": 1,
+            "noteCount": 184,
+            "minPitch": 43,
+            "maxPitch": 72,
+            "averagePitch": 58.2
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=815",
+        "licence": "CC-BY-2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "attribution": "Typeset by Erik Sjölund for the Mutopia Project",
+        "edition": "Traditioner af Swenska Folk-Dansar, 1st part, 1814",
+        "changes": null
+      }
+    },
+    {
+      "id": "62a74cce611ade3c365ae559541db55d3217a4556ff9a563a56ff7632ee4f0b4",
+      "fileName": "bach-prelude-in-c-bwv846.mid",
+      "title": "Prelude in C, BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "tags": [
+        "intermediate",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 116.667,
+        "durationTicks": 53760,
+        "ppq": 384,
+        "bars": 35,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 72,
+        "bpmMin": 72,
+        "bpmMax": 72,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 134,
+            "minPitch": 36,
+            "maxPitch": 64,
+            "averagePitch": 52.25
+          },
+          {
+            "channel": 1,
+            "noteCount": 415,
+            "minPitch": 50,
+            "maxPitch": 81,
+            "averagePitch": 64.44
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": null,
+        "changes": "Tempo set by us: ♩ = 72 (the typesetter’s ♩ = 60 replaced)."
+      }
+    },
+    {
+      "id": "07238719180171f76283756405ee43a0319226e869283bf29affb9e4c360e6f8",
+      "fileName": "bach-invention-8.mid",
+      "title": "Invention No. 8 in F, BWV 779",
+      "composer": "Johann Sebastian Bach",
+      "tags": [
+        "intermediate",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 66.667,
+        "durationTicks": 38400,
+        "ppq": 384,
+        "bars": 34,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 90,
+        "bpmMin": 90,
+        "bpmMax": 90,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 297,
+            "minPitch": 53,
+            "maxPitch": 84,
+            "averagePitch": 72.47
+          },
+          {
+            "channel": 2,
+            "noteCount": 301,
+            "minPitch": 36,
+            "maxPitch": 72,
+            "averagePitch": 56.13
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=61",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Bach-Gesellschaft",
+        "changes": null
+      }
+    },
+    {
+      "id": "010bd27e25904822e04a51f207083722e469fccb0b446ce5545fbd37378268bf",
+      "fileName": "mozart-sonata-k545-1.mid",
+      "title": "Sonata in C, K. 545, 1st mvt",
+      "composer": "Wolfgang Amadeus Mozart",
+      "tags": [
+        "intermediate",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 261.134,
+        "durationTicks": 279840,
+        "ppq": 480,
+        "bars": 146,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 136.54,
+        "bpmMin": 122.97,
+        "bpmMax": 139.65,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 2714,
+            "minPitch": 36,
+            "maxPitch": 89,
+            "averagePitch": 68.22
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/mozart.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "a1481bdafe94d33e0de8934c97aec45534c908bc797bae7293f626074aec2e07",
+      "fileName": "beethoven-fur-elise.mid",
+      "title": "Für Elise",
+      "composer": "Ludwig van Beethoven",
+      "tags": [
+        "intermediate",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 165.596,
+        "durationTicks": 90240,
+        "ppq": 480,
+        "bars": 125,
+        "timeSignatures": [
+          "3/8"
+        ],
+        "bpm": 69.18,
+        "bpmMin": 62.75,
+        "bpmMax": 71.55,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1041,
+            "minPitch": 33,
+            "maxPitch": 100,
+            "averagePitch": 64.07
+          }
+        ],
+        "meter": {
+          "main": "3/8",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/8"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 720,
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/beeth.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "4331944f94cad7274ca78feed308caa26aadde774ca3244bf0de084d139f6c91",
+      "fileName": "beethoven-moonlight-1.mid",
+      "title": "Moonlight Sonata, 1st mvt",
+      "composer": "Ludwig van Beethoven",
+      "tags": [
+        "intermediate",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 361.984,
+        "durationTicks": 132480,
+        "ppq": 480,
+        "bars": 69,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 49.49,
+        "bpmMin": 34.98,
+        "bpmMax": 52.5,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1144,
+            "minPitch": 29,
+            "maxPitch": 87,
+            "averagePitch": 58.37
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/beeth.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": "The coda’s bass theme (bars 60–67) moved from “Piano right first” to “Piano left”."
+      }
+    },
+    {
+      "id": "d433c0120d99e95fc6ac4347edf41d3f5f7828e12930dcf1e33cd1fe997ecfd9",
+      "fileName": "schumann-traumerei.mid",
+      "title": "Träumerei, Op. 15 No. 7",
+      "composer": "Robert Schumann",
+      "tags": [
+        "intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 128.299,
+        "durationTicks": 63360,
+        "ppq": 480,
+        "bars": 32,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 100,
+        "bpmMin": 28,
+        "bpmMax": 74.5,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 456,
+            "minPitch": 34,
+            "maxPitch": 82,
+            "averagePitch": 61.9
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 1920,
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/schum.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "6ebf8007aad266f93cceae37b7826a20b1014af57f812cad90d1bec7b72a6f0c",
+      "fileName": "chopin-mazurka-op7-1.mid",
+      "title": "Mazurka, Op. 7 No. 1",
+      "composer": "Frédéric Chopin",
+      "tags": [
+        "intermediate",
+        "romantic",
+        "polish"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 135.871,
+        "durationTicks": 149760,
+        "ppq": 480,
+        "bars": 104,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 144,
+        "bpmMin": 115.2,
+        "bpmMax": 150,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1229,
+            "minPitch": 39,
+            "maxPitch": 86,
+            "averagePitch": 64.19
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/chopin.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "96f39252f13b2bce9a97ba8fbe9dd0f887509e66dad27ff52c7549c7ff6fc089",
+      "fileName": "schubert-moment-musical-3.mid",
+      "title": "Moment musical No. 3",
+      "composer": "Franz Schubert",
+      "tags": [
+        "intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 103.199,
+        "durationTicks": 74880,
+        "ppq": 480,
+        "bars": 78,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 99.66,
+        "bpmMin": 72.18,
+        "bpmMax": 101.82,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1058,
+            "minPitch": 37,
+            "maxPitch": 82,
+            "averagePitch": 64.4
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/schub.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "40aa2016e9df9689a8c93595124771c10b0df2bb5972497a631286d24655eac6",
+      "fileName": "mendelssohn-venetian-boat-song.mid",
+      "title": "Venetian Boat Song, Op. 30 No. 6",
+      "composer": "Felix Mendelssohn",
+      "tags": [
+        "intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 122.593,
+        "durationTicks": 63552,
+        "ppq": 384,
+        "bars": 55,
+        "timeSignatures": [
+          "6/8"
+        ],
+        "bpm": 81,
+        "bpmMin": 81,
+        "bpmMax": 81,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 161,
+            "minPitch": 54,
+            "maxPitch": 88,
+            "averagePitch": 71.73
+          },
+          {
+            "channel": 2,
+            "noteCount": 417,
+            "minPitch": 33,
+            "maxPitch": 69,
+            "averagePitch": 53.36
+          }
+        ],
+        "meter": {
+          "main": "6/8",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "6/8"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 192,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1741",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Breitkopf & Härtel, 1874–1877",
+        "changes": "Tempo set from the score’s mark (Allegretto tranquillo): ♩. = 54."
+      }
+    },
+    {
+      "id": "ef9e82c0a421cf0dec4b3bdcf6a6cd68445ce041fc606fc2c6737de0bd39a71e",
+      "fileName": "satie-gymnopedie-1.mid",
+      "title": "Gymnopédie No. 1",
+      "composer": "Erik Satie",
+      "tags": [
+        "intermediate",
+        "impressionist"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 212.727,
+        "durationTicks": 89856,
+        "ppq": 384,
+        "bars": 78,
+        "timeSignatures": [
+          "3/4"
+        ],
+        "bpm": 66,
+        "bpmMin": 66,
+        "bpmMax": 66,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 128,
+            "minPitch": 60,
+            "maxPitch": 81,
+            "averagePitch": 73.08
+          },
+          {
+            "channel": 1,
+            "noteCount": 327,
+            "minPitch": 33,
+            "maxPitch": 69,
+            "averagePitch": 55.08
+          }
+        ],
+        "meter": {
+          "main": "3/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Dover edition",
+        "changes": "Repeat written out as the source has it (bars 1–31 twice, with the first and second endings); tempo set from the score’s mark (Lent et douloureux): ♩ = 66; the accompaniment chords moved from the treble track to the bass track (the left hand plays them)."
+      }
+    },
+    {
+      "id": "a4988dba91c83291e4016da87d19c03bd4ecf0087a186605d8615dd2e241bbb7",
+      "fileName": "canon-in-d.mid",
+      "title": "Canon in D",
+      "composer": "Johann Pachelbel",
+      "tags": [
+        "late intermediate",
+        "baroque"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 246.596,
+        "durationTicks": 195839,
+        "ppq": 480,
+        "bars": 102,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 100,
+        "bpmMin": 100,
+        "bpmMax": 100,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 786,
+            "minPitch": 62,
+            "maxPitch": 86,
+            "averagePitch": 73.66
+          },
+          {
+            "channel": 1,
+            "noteCount": 803,
+            "minPitch": 38,
+            "maxPitch": 66,
+            "averagePitch": 52.79
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "ours",
+        "url": "",
+        "licence": "CC0-1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "PianoMeister",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "e783e13d0030bb93196fa88abfaff93cde715b5b784da2cab39651394f77ffe3",
+      "fileName": "mozart-rondo-alla-turca.mid",
+      "title": "Rondo alla Turca",
+      "composer": "Wolfgang Amadeus Mozart",
+      "tags": [
+        "late intermediate",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 189.58,
+        "durationTicks": 214560,
+        "ppq": 480,
+        "bars": 223,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 151,
+        "bpmMin": 129,
+        "bpmMax": 151,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 2819,
+            "minPitch": 38,
+            "maxPitch": 88,
+            "averagePitch": 67.04
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 960,
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/mozart.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "f4a6bacb5541c906868ec02add6b5311185765159cc60883f7d6bb1512669d47",
+      "fileName": "beethoven-pathetique-2.mid",
+      "title": "Pathétique Sonata, 2nd mvt",
+      "composer": "Ludwig van Beethoven",
+      "tags": [
+        "late intermediate",
+        "classical"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 304.032,
+        "durationTicks": 70200,
+        "ppq": 480,
+        "bars": 73,
+        "timeSignatures": [
+          "2/4",
+          "9/16",
+          "2/4"
+        ],
+        "bpm": 26.67,
+        "bpmMin": 24.3,
+        "bpmMax": 37.49,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1641,
+            "minPitch": 29,
+            "maxPitch": 89,
+            "averagePitch": 56.96
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 2,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            },
+            {
+              "bar": 21,
+              "meter": "9/16"
+            },
+            {
+              "bar": 22,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/beeth.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": "The “Accompaniment left” track’s notes moved: in the theme’s statements (bars 1–8, 29–36, 51–58) to “Accompaniment right”, elsewhere to “Piano left”, so each track holds one hand’s notes."
+      }
+    },
+    {
+      "id": "e202d3941ce5f26397f57f59f0e2e4e3ad9e19061fa3c4dc596c5ee6a6a2548e",
+      "fileName": "chopin-nocturne-op9-2.mid",
+      "title": "Nocturne, Op. 9 No. 2",
+      "composer": "Frédéric Chopin",
+      "tags": [
+        "late intermediate",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 202.273,
+        "durationTicks": 85440,
+        "ppq": 384,
+        "bars": 37,
+        "timeSignatures": [
+          "12/8"
+        ],
+        "bpm": 66,
+        "bpmMin": 66,
+        "bpmMax": 66,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 471,
+            "minPitch": 55,
+            "maxPitch": 99,
+            "averagePitch": 78.76
+          },
+          {
+            "channel": 2,
+            "noteCount": 771,
+            "minPitch": 32,
+            "maxPitch": 74,
+            "averagePitch": 57.84
+          }
+        ],
+        "meter": {
+          "main": "12/8",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "12/8"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 192,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+        "licence": "CC-BY-SA-3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Typeset by Renato Biolcati Rinaldi for the Mutopia Project",
+        "edition": "G. Schirmer, New York, 1881",
+        "changes": null
+      }
+    },
+    {
+      "id": "33e4e81ee64ffb2edf90d1c6a1ddee7276507296bfb915c2bb775231a467f066",
+      "fileName": "joplin-the-entertainer.mid",
+      "title": "The Entertainer",
+      "composer": "Scott Joplin",
+      "tags": [
+        "late intermediate",
+        "ragtime"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 252.917,
+        "durationTicks": 116544,
+        "ppq": 384,
+        "bars": 152,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 72,
+        "bpmMin": 72,
+        "bpmMax": 72,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1394,
+            "minPitch": 60,
+            "maxPitch": 90,
+            "averagePitch": 74.29
+          },
+          {
+            "channel": 1,
+            "noteCount": 1227,
+            "minPitch": 29,
+            "maxPitch": 65,
+            "averagePitch": 54.26
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Original edition (1902)",
+        "changes": null
+      }
+    },
+    {
+      "id": "21ef2b529c4cb2bf095cdeda1deed7642f31dfb08b853d6022b0269346367f67",
+      "fileName": "joplin-solace.mid",
+      "title": "Solace",
+      "composer": "Scott Joplin",
+      "tags": [
+        "late intermediate",
+        "ragtime"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 246.25,
+        "durationTicks": 113472,
+        "ppq": 384,
+        "bars": 148,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 72,
+        "bpmMin": 72,
+        "bpmMax": 72,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1361,
+            "minPitch": 57,
+            "maxPitch": 88,
+            "averagePitch": 72.96
+          },
+          {
+            "channel": 1,
+            "noteCount": 803,
+            "minPitch": 36,
+            "maxPitch": 66,
+            "averagePitch": 54.04
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=482",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Original manuscript (1909)",
+        "changes": null
+      }
+    },
+    {
+      "id": "4f88281bca1917af6519a842d216308646d67845212e296760764ba0cb3947af",
+      "fileName": "chopin-fantaisie-impromptu.mid",
+      "title": "Fantaisie-Impromptu, Op. 66",
+      "composer": "Frédéric Chopin",
+      "tags": [
+        "advanced",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 270.396,
+        "durationTicks": 264960,
+        "ppq": 480,
+        "bars": 138,
+        "timeSignatures": [
+          "4/4"
+        ],
+        "bpm": 175.8,
+        "bpmMin": 79.5,
+        "bpmMax": 170.5,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 3050,
+            "minPitch": 31,
+            "maxPitch": 100,
+            "averagePitch": 64.63
+          }
+        ],
+        "meter": {
+          "main": "4/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/chopin.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "c683d8899c06e37278f4674d189f53d123c3279a97139ce3f1616e99f6d93945",
+      "fileName": "liszt-liebestraum-3.mid",
+      "title": "Liebestraum No. 3",
+      "composer": "Franz Liszt",
+      "tags": [
+        "advanced",
+        "romantic"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 245.336,
+        "durationTicks": 263040,
+        "ppq": 480,
+        "bars": 87,
+        "timeSignatures": [
+          "6/4",
+          "12/4",
+          "8/4",
+          "6/4",
+          "12/4",
+          "6/4"
+        ],
+        "bpm": 162.35,
+        "bpmMin": 80.22,
+        "bpmMax": 169.49,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1888,
+            "minPitch": 32,
+            "maxPitch": 103,
+            "averagePitch": 67.63
+          }
+        ],
+        "meter": {
+          "main": "6/4",
+          "changes": 5,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "6/4"
+            },
+            {
+              "bar": 25,
+              "meter": "12/4"
+            },
+            {
+              "bar": 26,
+              "meter": "8/4"
+            },
+            {
+              "bar": 27,
+              "meter": "6/4"
+            },
+            {
+              "bar": 60,
+              "meter": "12/4"
+            },
+            {
+              "bar": 62,
+              "meter": "6/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 2880,
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/liszt.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": "The tenor melody in bars 1–24 moved from “Piano left” to “Piano right” (played by the right hand’s thumb)."
+      }
+    },
+    {
+      "id": "477bf028d1422b6564e797170b7525acd797b0058a71efc864ef0c7a215400b1",
+      "fileName": "debussy-clair-de-lune.mid",
+      "title": "Clair de lune",
+      "composer": "Claude Debussy",
+      "tags": [
+        "advanced",
+        "impressionist"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 247.676,
+        "durationTicks": 154800,
+        "ppq": 480,
+        "bars": 72,
+        "timeSignatures": [
+          "9/8"
+        ],
+        "bpm": 100,
+        "bpmMin": 51,
+        "bpmMax": 107,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1491,
+            "minPitch": 27,
+            "maxPitch": 97,
+            "averagePitch": 66.23
+          }
+        ],
+        "meter": {
+          "main": "9/8",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "9/8"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/debuss.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": "Bar 17’s B♭ moved from “Piano left” to “Piano right”, as the score’s voices have it."
+      }
+    },
+    {
+      "id": "4492e0a92f17dd20bbb1d55a27781c5653f8da2459e844b91effe861d0d99780",
+      "fileName": "debussy-golliwoggs-cakewalk.mid",
+      "title": "Golliwogg’s Cakewalk",
+      "composer": "Claude Debussy",
+      "tags": [
+        "advanced",
+        "impressionist"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 142.959,
+        "durationTicks": 122160,
+        "ppq": 480,
+        "bars": 128,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 112.84,
+        "bpmMin": 76.5,
+        "bpmMax": 117.07,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1307,
+            "minPitch": 22,
+            "maxPitch": 94,
+            "averagePitch": 57.33
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "piano-midi",
+        "url": "http://piano-midi.de/debuss.htm",
+        "licence": "CC-BY-SA-3.0-DE",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "attribution": "Bernd Krueger, http://www.piano-midi.de",
+        "edition": null,
+        "changes": null
+      }
+    },
+    {
+      "id": "3dd712a85fabd267f5a2cee5cb23af4683408c2f29b8814721844498f1ee4f66",
+      "fileName": "joplin-maple-leaf-rag.mid",
+      "title": "Maple Leaf Rag",
+      "composer": "Scott Joplin",
+      "tags": [
+        "advanced",
+        "ragtime"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 144,
+        "durationTicks": 110592,
+        "ppq": 384,
+        "bars": 144,
+        "timeSignatures": [
+          "2/4"
+        ],
+        "bpm": 120,
+        "bpmMin": 120,
+        "bpmMax": 120,
+        "channels": [
+          {
+            "channel": 0,
+            "noteCount": 1193,
+            "minPitch": 60,
+            "maxPitch": 92,
+            "averagePitch": 73.47
+          },
+          {
+            "channel": 1,
+            "noteCount": 1373,
+            "minPitch": 32,
+            "maxPitch": 73,
+            "averagePitch": 54.66
+          }
+        ],
+        "meter": {
+          "main": "2/4",
+          "changes": 0,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "2/4"
+            }
+          ]
+        }
+      },
+      "barOneStartTick": 192,
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=23",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Original edition (1899)",
+        "changes": null
+      }
+    },
+    {
+      "id": "804f5018ea77194e7bf981c2c260136bfdf8b71fb1b579ced073802aa6cabf4f",
+      "fileName": "albeniz-rumores-de-la-caleta.mid",
+      "title": "Rumores de la Caleta (Malagueña), Op. 71",
+      "composer": "Isaac Albéniz",
+      "tags": [
+        "advanced",
+        "folk",
+        "spanish"
+      ],
+      "facts": {
+        "factsVersion": 2,
+        "durationSeconds": 234.918,
+        "durationTicks": 100605,
+        "ppq": 384,
+        "bars": 167,
+        "timeSignatures": [
+          "3/4",
+          "3/8",
+          "4/4",
+          "3/8",
+          "4/4"
+        ],
+        "bpm": 60,
+        "bpmMin": 50,
+        "bpmMax": 88,
+        "channels": [
+          {
+            "channel": 1,
+            "noteCount": 742,
+            "minPitch": 53,
+            "maxPitch": 93,
+            "averagePitch": 66.59
+          },
+          {
+            "channel": 2,
+            "noteCount": 686,
+            "minPitch": 36,
+            "maxPitch": 85,
+            "averagePitch": 53.77
+          }
+        ],
+        "meter": {
+          "main": "3/8",
+          "changes": 4,
+          "runs": [
+            {
+              "bar": 1,
+              "meter": "3/4"
+            },
+            {
+              "bar": 2,
+              "meter": "3/8"
+            },
+            {
+              "bar": 70,
+              "meter": "4/4"
+            },
+            {
+              "bar": 72,
+              "meter": "3/8"
+            },
+            {
+              "bar": 166,
+              "meter": "4/4"
+            }
+          ]
+        }
+      },
+      "source": {
+        "from": "mutopia",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=898",
+        "licence": "PD-Mutopia",
+        "licenceUrl": "https://creativecommons.org/licenses/publicdomain/",
+        "attribution": "",
+        "edition": "Unión Musical Española",
+        "changes": "Tempo set by us, by section; no metronome marks in the source."
+      }
+    }
+  ]
+}

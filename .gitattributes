@@ -1,0 +1,15 @@
+# Normalize line endings to LF in the repo (Windows-safe).
+* text=auto eol=lf
+
+# Binary assets
+*.mid binary
+*.midi binary
+*.mp3 binary
+*.ogg binary
+*.wav binary
+*.m4a binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary
+*.woff2 binary
